@@ -1,2 +1,2 @@
 # AE-GR2
-Project web app - Afaceri Electronice
+Project web app - Electronic Business
